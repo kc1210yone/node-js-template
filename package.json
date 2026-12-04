@@ -1,6 +1,7 @@
 {
   "name": "node-js-template",
   "version": "0.0.0",
+  "description": "",
   "private": true,
   "license": "UNLICENSED",
   "type": "module",

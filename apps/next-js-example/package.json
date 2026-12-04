@@ -1,6 +1,7 @@
 {
   "name": "@internal/next-js-example",
   "version": "0.0.0",
+  "description": "",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {
